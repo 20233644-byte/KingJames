@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shoe Collection - My Shoe collection</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+    <style>
+        body{
+            background-color: #f8f9fa;
+        }
+        .collection-hero{
+            background: url('https://www.nike.com/ph/t/jordan-stay-loyal-2-shoes-sDkgDk')center/cover no-repeat;
+            height: 45px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-shadow: 2px 2px 10px rgba(0,0,0,0.7);
+        }
+        .collection-hero h1{
+            font-size: 12pt;
+            font-weight: bold;
+        }
+        .shoe-card img{
+            height: 250px;
+            object-fit: cover;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">My Shoe Collection</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="collection.html">Collection</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="about.html">About Me</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <section class="collection-hero">
+        <h1>My Shoe Collection</h1>
+    </section>
+    <section class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">All Shoes</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card shoe-card shadow-sm">
+                        <img src="c:\Users\LENOVO\Downloads\Lebron+XXIII+LUX+EP.avif" class="card-img-top" alt="Lebron XXIII EP">
+                        <div class="card-body">
+                            <h5 class="card-title">Nike Lebron XXIII EP</h5>
+                            <p class="card-text">Power, cushioning, and speed. LeBron's signature shoe built for dominance.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card shoe-card shadow-sm">
+                        <img src="https://static.nike.com/a/images/w_1280,q_auto,f_auto/e7ae0eac-d43a-444a-a73b-1eb6c15107d3/kobe-6-protro-jalen-brunson-iq5774-300.jpg" alt="Kobe 6 protro Jalen-Brunson">
+                        <div class="card-body">
+                            <h5 class="card-title">Nike Kobe 6 Protro Jalen-Brunson</h5>
+                            <p class="card-text">Lightweight and responsive. Designed for guards who need speed.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="cold-md-4">
+                    <div class="card shadow-sm">
+                        <img src="data:image/jpeg;base64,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"class=card-img-top alt="Chuck Taylor All-Star">
+                        <div class="card-body">
+                            <h5 class="card-title">Converse Chuck Taylor All-Star</h5>
+                            <p class="card-text">an iconic, versatile sneaker with a crisp, clean look, featuring a durable canvas upper, signature rubber toe cap, vulcanized rubber sole with diamond tread, medial eyelets for breathability, and classic All Star branding</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card shoe-card shadow-sm">
+                <img src="https://underarmour.scene7.com/is/image/Underarmour/3027645-100_DEFAULT?rp=standard-30pad%7CpdpMainDesktop&scl=1&fmt=jpg&qlt=85&resMode=sharp2&cache=on%2Con&bgc=f0f0f0&wid=566&hei=708&size=536%2C688" class="card-img-top" alt="Curry flow 12">
+                <div class="card-body">
+                    <h5 class="card-title">Curry Flow 12</h5>
+                    <p class="card-text">Built for quick cuts and sharp shooting—Steph Curry style.</p>
+                </div>  
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card shoe-card shadow-sm">
+                <img src="https://static.nike.com/a/images/t_web_pdp_535_v2/f_auto/bd49c2b3-ecbc-406a-82b5-4f17fc52ab60/HYPERDUNK+2017+LOW+EP.png" class="card-img-top" alt="Hyperdunk 2017 low">
+                <div class="card-body">
+                    <h5 class="card-title">Nike Hyperdunk 2017 low</h5>
+                    <p class="card-text">a performance basketball shoe known for its lightweight, breathable woven upper and innovative Nike React foam cushioning, offering plush comfort, support, and responsive energy return for agile play, featuring a pressure-mapped rubber outsole for targeted traction, all in a sleek, 
+                        often monochromatic, low-top design ideal for quick movements on court.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
